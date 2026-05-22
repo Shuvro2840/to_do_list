@@ -1,17 +1,28 @@
-# to_do_list
+# To-Do List Application 📱
 
-A new Flutter project.
+A beautiful, modern, and minimalist To-Do List UI built using Flutter. This project demonstrates clean UI architecture, responsive widget layouts, and explicit multi-screen navigation.
 
-## Getting Started
+## 🚀 Features
+* **Clean Architecture:** Organized directory separation (`screens` and `widgets`) for modular code maintenance.
+* **Modern UI Elements:** Custom cards utilizing a mix of container decorations, shadow depths, and clean status tags.
+* **Smooth Navigation:** Seamless page transitions between the main Task view and the creation screen using Flutter's `Navigator`.
 
-This project is a starting point for a Flutter application.
+## 📸 Screenshots
+| Task List Screen | Add Task Screen |
+| --- | --- |
+| ![Task List](https://github.com/Shuvro2840/to_do_list/blob/main/your_image1.png?raw=true) | ![Add Task](https://github.com/Shuvro2840/to_do_list/blob/main/your_image2.png?raw=true) |
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack & Widgets Used
+* **Framework:** Flutter (Dart)
+* **Core Widgets:** `Scaffold`, `ListView`, `Card`, `Container`, `TextFormField`, `ElevatedButton`, `FloatingActionButton`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Architecture Layout
+The project follows a modular presentation layer layout:
+```text
+lib/
+├── screens/
+│   ├── add_task_screen.dart
+│   └── task_list_screen.dart
+├── widgets/
+│   └── task_card.dart
+└── main.dart
