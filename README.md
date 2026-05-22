@@ -8,9 +8,11 @@ A beautiful, modern, and minimalist To-Do List UI built using Flutter. This proj
 * **Smooth Navigation:** Seamless page transitions between the main Task view and the creation screen using Flutter's `Navigator`.
 
 ## 📸 Screenshots
+
 | Task List Screen | Add Task Screen |
 | --- | --- |
-| | ![Task List](https://github.com/Shuvro2840/to_do_list/blob/main/assets/task_list.png?raw=true) | ![Add Task](https://github.com/Shuvro2840/to_do_list/blob/main/assets/add_task.png?raw=true) |
+| ![Task List](https://github.com/Shuvro2840/to_do_list/blob/main/assets/task_list.png?raw=true) | ![Add Task](https://github.com/Shuvro2840/to_do_list/blob/main/assets/add_task.png?raw=true) |
+
 ## 🛠️ Tech Stack & Widgets Used
 * **Framework:** Flutter (Dart)
 * **Core Widgets:** `Scaffold`, `ListView`, `Card`, `Container`, `TextFormField`, `ElevatedButton`, `FloatingActionButton`.
